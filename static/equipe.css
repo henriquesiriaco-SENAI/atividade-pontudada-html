@@ -1,98 +1,132 @@
+:root {
+--bg-page: #f4f6f9;
+--bg-card: rgba(255, 255, 255, 0.94);
+--bg-soft: #f8fafc;
+--text-main: #0f172a;
+--text-muted: #475569;
+--border: #e2e8f0;
+--primary: #2563eb;
+--radius: 12px;
+
+/* Troque pela imagem de fundo da página de equipe */
+--bg-equipe: url("../static/img/equipe.png");
+}
+
 * {
-margin: 0;
-padding: 0;
 box-sizing: border-box;
+}
+
+body.body-equipe {
+margin: 0;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
 font-family: 'Times New Roman', Times, serif;
+color: var(--text-main);
+background-color: var(--bg-page);
+background-image: linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.35)), var(--bg-equipe);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
 }
-
-body.body-index {
-    background-image: url(../static/img/equipe.png);
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
-
 
 .cabecalho {
-    width: 100%;
-    padding: 20px 40px;
-    display: flex;
-    justify-content: flex-end;
+padding: 16px 24px;
+display: flex;
+justify-content: flex-end;
 }
 
 .menu-cantinho {
-    background-color:rgb(239, 241, 238);
-    padding: 10px 15px;
-    border-radius: 50px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    display: flex;
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+background: var(--bg-card);
+border: 1px solid var(--border);
+border-radius: var(--radius);
+padding: 6px;
 }
 
 .botao-nav {
 text-decoration: none;
-color: #3bd2f8;
+color: var(--text-muted);
+font-size: 0.9rem;
 font-weight: 600;
-font-size: 15px;
-padding: 8px 18px;
-border-radius: 25px;
+padding: 8px 12px;
+border-radius: 8px;
 }
+
+.botao-nav:hover,
+.botao-nav.ativo {
+background: var(--primary);
+color: #ffffff;
+}
+
 .conteudo-principal {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
+flex: 1;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 16px 24px 32px;
 }
 
 .cartao-boas-vindas {
-    background-color: #ffffff;
-    max-width: 550px;
-    width: 100%;
-    padding: 40px 30px;
-    border-radius: 20px;
-    text-align: center;
-    box-shadow: 0 8px 25px rgba(243, 24, 24, 0.06);
-    border-top: 6px solid #3120f4; 
+width: 100%;
+max-width: 560px;
+background: var(--bg-card);
+border: 1px solid var(--border);
+border-radius: var(--radius);
+padding: 28px;
+text-align: center;
+box-shadow: 0 10px 25px rgba(15, 23, 42, 0.14);
 }
 
 .cartao-boas-vindas h1 {
-    color: #2c3e50;
-    font-size: 28px;
-    margin-bottom: 20px;
-}
-
-.logo-pet {
-    width: 180px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 4px solid #fdf8f2;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    margin-bottom: 25px;
+margin: 0 0 10px;
+font-size: 1.8rem;
 }
 
 .texto-destaque {
-    font-size: 18px;
-    font-weight: 500;
-    color: #444444;
-    margin-bottom: 10px;
+margin: 0 0 6px;
+font-weight: 600;
 }
 
 .texto-secundario {
-    font-size: 15px;
-    color: #777777;
-    line-height: 1.5;
+margin: 0 0 20px;
+color: var(--text-muted);
+font-size: 0.95rem;
 }
 
+.lista-equipe {
+display: flex;
+flex-direction: column;
+gap: 10px;
+text-align: left;
+}
+
+.membro-simples {
+background: var(--bg-soft);
+border: 1px solid var(--border);
+border-radius: 8px;
+padding: 12px 14px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 12px;
+font-size: 0.92rem;
+}
+
+.membro-simples span {
+color: var(--text-muted);
+}
 
 .rodape {
-    text-align: center;
-    padding: 20px;
-    background-color: #f4ece1;
-    color: #666666;
-    font-size: 14px;
-    margin-top: 40px;
+text-align: center;
+padding: 14px 24px 24px;
+font-size: 0.88rem;
+color: #ffffff;
+text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
 }
 
-
+.rodape p {
+margin: 0;
+}

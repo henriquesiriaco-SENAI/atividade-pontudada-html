@@ -1,0 +1,86 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body-portfolio {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+
+  background-image: url(../static/img/vava.jpg);
+
+}
+
+/* Cabeçalho e menu no canto direito */
+.cabecalho {
+  padding: 20px 32px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.menu-cantinho {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.botao-nav {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.12);
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.botao-nav:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Conteúdo principal centralizado */
+.conteudo-principal {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.cartao-boas-vindas {
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  padding: 36px 24px;
+  background-color: rgba(15, 23, 42, 0.78);
+  border-radius: 12px;
+}
+
+.cartao-boas-vindas h1 {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.texto-destaque {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.texto-secundario {
+  font-size: 15px;
+  color: #cbd5e1;
+}
+
+/* Rodapé */
+.rodape {
+  text-align: center;
+  padding: 16px;
+  font-size: 14px;
+  color: #cbd5e1;
+  background-color: rgba(15, 23, 42, 0.75);
+}
