@@ -6,11 +6,11 @@ font-family: 'Times New Roman', Times, serif;
 }
 
 body.body-index {
-    background-color: #e8e5e3;
-    color: #333333;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+    background-image: url(../static/img/background\ ekko.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 
@@ -31,7 +31,7 @@ body.body-index {
 
 .botao-nav {
 text-decoration: none;
-color: #f2160e;
+color: #3bd2f8;
 font-weight: 600;
 font-size: 15px;
 padding: 8px 18px;
@@ -53,7 +53,7 @@ border-radius: 25px;
     border-radius: 20px;
     text-align: center;
     box-shadow: 0 8px 25px rgba(243, 24, 24, 0.06);
-    border-top: 6px solid #ff0707; 
+    border-top: 6px solid #3120f4; 
 }
 
 .cartao-boas-vindas h1 {
@@ -94,3 +94,5 @@ border-radius: 25px;
     font-size: 14px;
     margin-top: 40px;
 }
+
+
