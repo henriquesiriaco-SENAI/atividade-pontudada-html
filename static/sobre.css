@@ -1,0 +1,78 @@
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f4f5;
+color: #333333;
+margin: 0;
+padding: 0;
+}
+
+
+header {
+padding: 20px;
+text-align: right; 
+}
+
+
+.menu {
+display: inline-block; 
+background-color: #ffffff;
+padding: 10px;
+border-radius: 10px;
+border: 1px solid #cbd5e1;
+}
+
+
+.menu a {
+text-decoration: none;
+color: #0284c7;
+font-weight: bold;
+padding: 8px 14px;
+border-radius: 6px;
+}
+
+.caixa {
+background-color: #ffffff;
+max-width: 600px;
+margin: 30px auto; 
+padding: 30px;
+border-radius: 10px;
+border: 1px solid #cbd5e1;
+text-align: center;
+}
+
+h1 {
+color: #0369a1;
+margin-bottom: 20px;
+}
+
+
+.foto-diretor {
+width: 150px;
+height: 150px;
+
+}
+
+h2 {
+margin-top: 12px;
+margin-bottom: 4px;
+font-size: 20px;
+}
+
+.historia {
+text-align: left;
+border-top: 1px solid #e2e8f0;
+padding-top: 15px;
+}
+
+.historia p {
+line-height: 1.6;
+}
+
+
+footer {
+text-align: center;
+padding: 20px;
+color: #64748b;
+font-size: 14px;
+}
