@@ -27,9 +27,9 @@ def servicos():
     return render_template('servicos.html')
 
 # CARREGA A PÁGINA "produtos.html".
-@app.route('/portfolio')
-def portfolio():
-    return render_template('portfolio.html')
+@app.route('/portifolio')
+def portifolio():
+    return render_template('portifolio.html')
 
 @app.route('/equipe')
 def equipe():
