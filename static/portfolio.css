@@ -6,7 +6,7 @@ font-family: 'Times New Roman', Times, serif;
 }
 
 body.body-index {
-  background-image: url(../static/);
+  background-image: url(../static/img/portfolio.webp);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
