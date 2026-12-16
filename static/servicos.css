@@ -1,0 +1,87 @@
+body {
+font-family: Arial, sans-serif;
+color: #333333;
+margin: 0;
+padding: 0;
+text-align: center;
+
+/* IMAGEM DE FUNDO DE SERVIÇOS */
+background-image: url(../static/img/servicos.jpg);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+min-height: 100vh;
+}
+
+header {
+padding: 20px;
+text-align: right;
+}
+
+.menu {
+display: inline-block;
+background-color: #03acf9;
+padding: 10px;
+border-radius: 8px;
+border: 1px solid #cbd5e1;
+}
+
+.menu a {
+text-decoration: none;
+color: #0284c7;
+font-weight: bold;
+padding: 8px 12px;
+border-radius: 5px;
+}
+
+.menu a:hover {
+background-color: #0284c7;
+color: #ffffff;
+}
+
+.caixa {
+background-color: rgba(255, 255, 255, 0.92);
+max-width: 600px;
+margin: 30px auto;
+padding: 30px;
+border-radius: 10px;
+border: 1px solid #cbd5e1;
+}
+
+h1 {
+color: #0369a1;
+margin-bottom: 5px;
+}
+
+.subtitulo {
+color: #64748b;
+margin-bottom: 25px;
+}
+
+.item-servico {
+text-align: left;
+background-color: #f8fafc;
+border: 1px solid #cbd5e1;
+border-left: 4px solid #0284c7;
+padding: 15px;
+border-radius: 6px;
+margin-bottom: 15px;
+}
+
+.item-servico h2 {
+color: #0369a1;
+font-size: 18px;
+margin: 0 0 8px 0;
+}
+
+.item-servico p {
+margin: 0;
+line-height: 1.5;
+}
+
+footer {
+margin-top: 50px;
+padding: 20px;
+color: #ffffff;
+font-size: 14px;
+}
